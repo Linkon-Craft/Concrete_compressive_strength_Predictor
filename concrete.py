@@ -5,7 +5,7 @@ import joblib as jb
 
 
 
-cocrete = pd.read_excel(r"C:\Users\HI\Downloads\concrete+compressive+strength\Concrete_Data.xls", engine="xlrd")
+cocrete = pd.read_excel(r"C:\Users\HI\Desktop\Concrete_data_project\Concrete_Data.xls" , engine="xlrd")
 cocrete
 
 X = cocrete.drop(["Concrete compressive strength(MPa, megapascals) "], axis=1)
