@@ -5,4 +5,4 @@ joblib
 CatBoost
 Scikit-learn
 Plotly
-
+xlrd
